@@ -1,0 +1,128 @@
+# ====================================
+# 🎯 Spring Boot (Maven Backend)
+# ====================================
+Backend/target/
+Backend/.mvn/
+Backend/mvnw
+Backend/mvnw.cmd
+Backend/pom.xml.tag
+Backend/pom.xml.releaseBackup
+Backend/pom.xml.versionsBackup
+Backend/pom.xml.next
+Backend/release.properties
+Backend/dependency-reduced-pom.xml
+
+# Spring Tool Suite / Eclipse
+Backend/.classpath
+Backend/.project
+Backend/.settings/
+Backend/.factorypath
+Backend/.apt_generated/
+Backend/.sts4-cache/
+
+# IntelliJ
+Backend/.idea/
+Backend/*.iml
+
+# Logs
+Backend/*.log
+
+# Ignore Eclipse/STS4 metadata
+Backend/.metadata/
+
+# ====================================
+# ⚛️ React (Frontend)
+# ====================================
+frontend/node_modules/
+frontend/.cache/
+frontend/build/
+frontend/dist/
+frontend/.next/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# npm/yarn lock files (optional, if using one consistently)
+# frontend/yarn.lock
+# frontend/package-lock.json
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.log
+
+# ====================================
+# 🧠 Common Ignore Rules
+# ====================================
+
+# OS generated
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.swp
+*.swo
+*.tmp
+*.bak
+*~
+
+# Environment
+.env
+*.env
+
+# Node (React frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+
+# React cache
+.cache/
+.eslintcache
+
+
+
+# VSCode
+.vscode/
+.history/
+
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+.metadata/
